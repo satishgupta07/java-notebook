@@ -1,0 +1,17 @@
+# Compiled class files
+*.class
+
+# Compiled output directory
+out/
+
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/.gitignore
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
